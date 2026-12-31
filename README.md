@@ -4,7 +4,7 @@ Landing de **Dosi**, una app de microlearning de negociació, psicologia i
 comunicació per a Android i iOS. Cada dia dóna una "dosi" de targetes d'uns
 20-30 segons amb idees d'autors reconeguts.
 
-Construïda amb **Astro 4 + React + Tailwind + daisyUI**. Contingut, README i
+Construïda amb **Astro 7 + React + Tailwind + daisyUI**. Contingut, README i
 tota la interfície en català; preparada per a més idiomes (vegeu
 [Com afegir un idioma](#com-afegir-un-idioma)).
 
